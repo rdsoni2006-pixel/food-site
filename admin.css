@@ -1,0 +1,46 @@
+body {
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #FACC15;
+}
+
+#ordersContainer {
+  max-width: 800px;
+  margin: auto;
+}
+
+.order-card {
+  background: #1c1c1c;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.order-card h3 {
+  color: #FACC15;
+}
+
+.order-card button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+}
+
+.done-btn {
+  background: green;
+  color: white;
+}

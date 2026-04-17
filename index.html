@@ -1,483 +1,508 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>food site</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-   <div class="hero"  id="home">
-     <nav>
-     <button class="hamburger" id="hamburger">
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>food site</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   </head>
+   <body>
+      <div class="hero"  id="home">
+      <nav>
+      <button class="hamburger" id="hamburger">
 
-        <span></span>
-        <span></span>
          <span></span>
+         <span></span>
+            <span></span>
 
-     </button>
+      </button>
 
-<a href="#" class="logo">Rest & Dine
-</a>
+   <a href="#" class="logo">The Pasta Point
+   </a>
 
 
 
-<ul id="navMenu">
-   <li class="close-btn">✖</li>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#menu">Menu</a></li>
-<li><a href="#reviews">Reviews</a></li>
-<li><a href="#blog">Blog</a></li>
-</ul>
+   <ul id="navMenu">
+   <li><a href="#home">Home</a></li>
+   <li><a href="#about">About</a></li>
+   <li><a href="#menu">Menu</a></li>
+   <li><a href="#reviews">Reviews</a></li>
+   <li><a href="#blog">Blog</a></li>
+   </ul>
 
-<div class="nav-buttons">
+   <div class="nav-buttons">
 
-<div class="cart-icon" id="cartIcon">
-🛒
+   <div class="cart-icon" id="cartIcon">
+<i class="fas fa-shopping-cart"></i>
 <span id="cart-count">0</span>
 </div>
 
-</div>
-
-</nav>  
-    
-      
-     <div class="content">
-        <h2>A Taste Sensation, <br>Something unforgettable</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit necessitatibus saepe nam, sunt porro sapiente? <br> Omnis voluptatibus, fugiat veniam vitae eveniet possimus esse aspernatur sequi quam atque alias minus </p>
-        <button id="orderBtn">Order Now</button>
-        <button class="know-more">Know More</button>
-     </div>
-       
    </div>
-   <section id="menu" class="menu-section">
-
-<h1 class="menu-title">Our Menu</h1>
-<!-- YOUTUBE STYLE SEARCH BAR -->
-
-<div class="menu-search">
-
-<div class="yt-search-box">
-
-<span class="yt-search-icon">🔍</span>
-
-<input 
-type="text" 
-id="menu-search-input"
-placeholder="Search food items..."
->
-
-<button id="searchBtn">
-Search
-</button>
-
-</div>
-
-</div>
-</div>
-<!-- CATEGORY BUTTONS -->
-
-<div class="menu-filters">
-
-<button class="filter-btn active" data-filter="all">
-All
-</button>
-
-<button class="filter-btn" data-filter="pasta">
-Pasta
-</button>
-<button class="filter-btn" data-filter="sandwich">
-Sandwich
-</button>
-<button class="filter-btn" data-filter="pizza">
-Pizza
-</button>
-<button class="filter-btn" data-filter="burger">
-Burger
-</button>
-<button class="filter-btn" data-filter="momos">
-Momos
-</button>
-<button class="filter-btn" data-filter="fries">
-Fries
-</button>
-<button class="filter-btn" data-filter="maggi">
-Maggi
-</button>
-<button class="filter-btn" data-filter="beverages">
-Beverages
-</button>
-
-
-</div>
-
-<div class="menu-container">
-
-<!-- PASTA -->
-
-<h2 class="category-title">Pasta</h2>
-
-<div class="food-card" data-category="pasta" >
-<h3>Masala Pasta</h3>
-<p>₹60</p>
-<button class="add-cart" data-price="60">
-Add to Cart
-</button>
-</div>
-
-<div class="food-card" data-category="pasta">
-<h3>White Sauce Pasta</h3>
-<p>₹70</p>
-<button class="add-cart" data-price="70">
-Add to Cart
-</button>
-</div>
-
-<div class="food-card" data-category="pasta">
-<h3>Red Sauce Pasta</h3>
-<p>₹70</p>
-<button class="add-cart" data-price="70">Add to Cart</button>
-</div>
-
-<div class="food-card" data-category="pasta">
-<h3>Cheese Pasta</h3>
-<p>₹140</p>
-<button class="add-cart" data-price="140" >Add to Cart</button>
-</div>
-
-
-<!-- SANDWICH -->
-
-<h2 class="category-title">Sandwich</h2>
-
-<div class="food-card"data-category="sandwich">
-<h3>Veg Sandwich</h3>
-<p>₹50</p>
-<button class="add-cart" data-price="50">Add to Cart</button>
-</div>
-
-<div class="food-card" data-category="sandwich">
-<h3>Paneer Sandwich</h3>
-<p>₹90</p>
-<button class="add-cart" data-price="90">Add to Cart</button>
-</div>
-
-<div class="food-card" data-category="sandwich">
-<h3>Cheese Sandwich</h3>
-<p>₹40</p>
-<button class="add-cart" data-price="40">Add to Cart</button>
-</div>
-
-<div class="food-card" data-category="sandwich">
-<h3>Club Sandwich</h3>
-<p>₹60</p>
-<button class="add-cart" data-price="60">Add to Cart</button>
-</div>
 
+   </nav>  
+      
+         
+      <div class="content">
+         <h2>A Taste Sensation, <br>Something unforgettable</h2>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit necessitatibus saepe nam, sunt porro sapiente? <br> Omnis voluptatibus, fugiat veniam vitae eveniet possimus esse aspernatur sequi quam atque alias minus </p>
+         <button id="orderBtn">Order Now</button>
+         <button class="know-more">Know More</button>
+      </div>
+         
+      </div>
+      <section id="menu" class="menu-section">
+
+   <h1 class="menu-title">Our Menu</h1>
+   <!-- YOUTUBE STYLE SEARCH BAR -->
+
+   <div class="menu-search">
+
+   <div class="yt-search-box">
+    <span class="yt-search-icon">
+<i class="fas fa-search"></i>
+</span>
+
+   <input 
+   type="text" 
+   id="menu-search-input"
+   placeholder="Search food items..."
+   >
+
+   <button id="searchBtn">
+   Search
+   </button>
+
+   </div>
+
+   </div>
+
+   <!-- CATEGORY BUTTONS -->
+
+   <div class="menu-filters">
+
+   <button class="filter-btn active" data-filter="all">
+   All
+   </button>
+
+   <button class="filter-btn" data-filter="pasta">
+   Pasta
+   </button>
+   <button class="filter-btn" data-filter="sandwich">
+   Sandwich
+   </button>
+   <button class="filter-btn" data-filter="pizza">
+   Pizza
+   </button>
+   <button class="filter-btn" data-filter="burger">
+   Burger
+   </button>
+   <button class="filter-btn" data-filter="momos">
+   Momos
+   </button>
+   <button class="filter-btn" data-filter="fries">
+   Fries
+   </button>
+   <button class="filter-btn" data-filter="maggi">
+   Maggi
+   </button>
+   <button class="filter-btn" data-filter="beverages">
+   Beverages
+   </button>
+
+
+   </div>
+
+   <div class="menu-container">
+
+   <!-- PASTA -->
+
+   <h2 class="category-title">Pasta</h2>
+
+   <div class="food-card" data-category="pasta" >
+   <h3>Masala Pasta</h3>
+   <p>₹60</p>
+   <button class="add-cart" data-price="60">
+   Add to Cart
+   </button>
+   </div>
+
+   <div class="food-card" data-category="pasta">
+   <h3>White Sauce Pasta</h3>
+   <p>₹70</p>
+   <button class="add-cart" data-price="70">
+   Add to Cart
+   </button>
+   </div>
+
+   <div class="food-card" data-category="pasta">
+   <h3>Red Sauce Pasta</h3>
+   <p>₹70</p>
+   <button class="add-cart" data-price="70">Add to Cart</button>
+   </div>
 
-<!-- PIZZA -->
-
-<h2 class="category-title">Pizza</h2>
+   <div class="food-card" data-category="pasta">
+   <h3>Cheese Pasta</h3>
+   <p>₹140</p>
+   <button class="add-cart" data-price="140" >Add to Cart</button>
+   </div>
 
-<div class="food-card" data-category="pizza">
-<h3>Onion Pizza</h3>
-<p>₹90</p>
-<button class="add-cart" data-price="90">Add to Cart</button>
-</div>
-
-<div class="food-card" data-category="pizza">
-<h3>Capsicum Pizza</h3>
-<p>₹100</p>
-<button class="add-cart" data-price="100">Add to Cart</button>
-</div>
 
-<div class="food-card" >
-<h3>Paneer Pizza</h3>
-<p>₹140</p>
-<button class="add-cart" data-price="140">Add to Cart</button>
-</div>
+   <!-- SANDWICH -->
 
-<div class="food-card" data-category="pizza">
-<h3>Margherita Pizza</h3>
-<p>₹110</p>
-<button class="add-cart" data-price="110">Add to Cart</button>
-</div>
+   <h2 class="category-title">Sandwich</h2>
 
-
-<!-- BURGER -->
-
-<h2 class="category-title">Burger</h2>
-
-<div class="food-card" data-category="burger">
-<h3>Veg Burger</h3>
-<p>₹30</p>
-<button class="add-cart" data-price="30">Add to Cart</button>
-</div>
+   <div class="food-card"data-category="sandwich">
+   <h3>Veg Sandwich</h3>
+   <p>₹50</p>
+   <button class="add-cart" data-price="50">Add to Cart</button>
+   </div>
 
-<div class="food-card" data-category="burger">
-<h3>Cheese Burger</h3>
-<p>₹60</p>
-<button class="add-cart" data-price="60">Add to Cart</button>
-</div>
+   <div class="food-card" data-category="sandwich">
+   <h3>Paneer Sandwich</h3>
+   <p>₹90</p>
+   <button class="add-cart" data-price="90">Add to Cart</button>
+   </div>
 
+   <div class="food-card" data-category="sandwich">
+   <h3>Cheese Sandwich</h3>
+   <p>₹40</p>
+   <button class="add-cart" data-price="40">Add to Cart</button>
+   </div>
 
-<!-- MOMOS -->
+   <div class="food-card" data-category="sandwich">
+   <h3>Club Sandwich</h3>
+   <p>₹60</p>
+   <button class="add-cart" data-price="60">Add to Cart</button>
+   </div>
 
-<h2 class="category-title">Momos</h2>
 
-<div class="food-card"  data-category="momos">
-<h3>Veg Momos</h3>
-<p>₹60</p>
-<button class="add-cart" data-price="60">Add to Cart</button>
-</div>
+   <!-- PIZZA -->
 
-<div class="food-card" data-category="momos">
-<h3>Paneer Momos</h3>
-<p>₹80</p>
-<button class="add-cart" data-price="80">Add to Cart</button>
-</div>
+   <h2 class="category-title">Pizza</h2>
 
-<div class="food-card" data-category="momos">
-<h3>Cheese Momos</h3>
-<p>₹90</p>
-<button class="add-cart" data-price="90">Add to Cart</button>
-</div>
+   <div class="food-card" data-category="pizza">
+   <h3>Onion Pizza</h3>
+   <p>₹90</p>
+   <button class="add-cart" data-price="90">Add to Cart</button>
+   </div>
 
+   <div class="food-card" data-category="pizza">
+   <h3>Capsicum Pizza</h3>
+   <p>₹100</p>
+   <button class="add-cart" data-price="100">Add to Cart</button>
+   </div>
 
-<!-- FRIES -->
+   <div class="food-card" data-category="pizza"> 
+   <h3>Paneer Pizza</h3>
+   <p>₹140</p>
+   <button class="add-cart" data-price="140">Add to Cart</button>
+   </div>
 
-<h2 class="category-title">Fries</h2>
+   <div class="food-card" data-category="pizza">
+   <h3>Margherita Pizza</h3>
+   <p>₹110</p>
+   <button class="add-cart" data-price="110">Add to Cart</button>
+   </div>
 
-<div class="food-card" data-category="fries">
-<h3>Plain Fries</h3>
-<p>₹50</p>
-<button class="add-cart" data-price="50">Add to Cart</button>
-</div>
 
-<div class="food-card" data-category="fries">
-<h3>Peri Peri Fries</h3>
-<p>₹70</p>
-<button class="add-cart" data-price="70">Add to Cart</button>
-</div>
+   <!-- BURGER -->
 
-<div class="food-card" data-category="fries  ">
-<h3>Cheese Fries</h3>
-<p>₹80</p>
-<button class="add-cart" data-price="80">Add to Cart</button>
-</div>
+   <h2 class="category-title">Burger</h2>
 
+   <div class="food-card" data-category="burger">
+   <h3>Veg Burger</h3>
+   <p>₹30</p>
+   <button class="add-cart" data-price="30">Add to Cart</button>
+   </div>
 
-<!-- MAGGI -->
+   <div class="food-card" data-category="burger">
+   <h3>Cheese Burger</h3>
+   <p>₹60</p>
+   <button class="add-cart" data-price="60">Add to Cart</button>
+   </div>
 
-<h2 class="category-title">Maggi</h2>
 
-<div class="food-card"  data-category="maggi">
-<h3>Plain Maggi</h3>
-<p>₹40</p>
-<button class="add-cart" data-price="40">Add to Cart</button>
-</div>
+   <!-- MOMOS -->
 
-<div class="food-card"  data-category="maggi">
-<h3>Masala Maggi</h3>
-<p>₹50</p>
-<button class="add-cart" data-price="50">Add to Cart</button>
-</div>
+   <h2 class="category-title">Momos</h2>
 
-<div class="food-card" data-category="maggi">
-<h3>Cheese Maggi</h3>
-<p>₹60</p>
-<button class="add-cart" data-price="60">Add to Cart</button>
-</div>
+   <div class="food-card"  data-category="momos">
+   <h3>Veg Momos</h3>
+   <p>₹60</p>
+   <button class="add-cart" data-price="60">Add to Cart</button>
+   </div>
 
+   <div class="food-card" data-category="momos">
+   <h3>Paneer Momos</h3>
+   <p>₹80</p>
+   <button class="add-cart" data-price="80">Add to Cart</button>
+   </div>
 
-<!-- BEVERAGES -->
+   <div class="food-card" data-category="momos">
+   <h3>Cheese Momos</h3>
+   <p>₹90</p>
+   <button class="add-cart" data-price="90">Add to Cart</button>
+   </div>
 
-<h2 class="category-title">Beverages</h2>
 
-<div class="food-card" data-category="beverages">
-<h3>Cold Drink</h3>
-<p>₹30</p>
-<button class="add-cart" data-price="30">Add to Cart</button>
-</div>
+   <!-- FRIES -->
 
-<div class="food-card"  data-category="beverages">
-<h3>Coffee</h3>
-<p>₹40</p>
-<button class="add-cart" data-price="40">Add to Cart</button>
-</div>
+   <h2 class="category-title">Fries</h2>
 
-</div>
+   <div class="food-card" data-category="fries">
+   <h3>Plain Fries</h3>
+   <p>₹50</p>
+   <button class="add-cart" data-price="50">Add to Cart</button>
+   </div>
 
-</section>
-<section id="about" class="about-section">
+   <div class="food-card" data-category="fries">
+   <h3>Peri Peri Fries</h3>
+   <p>₹70</p>
+   <button class="add-cart" data-price="70">Add to Cart</button>
+   </div>
 
-<h1>About Us</h1>
+   <div class="food-card" data-category="fries">
+   <h3>Cheese Fries</h3>
+   <p>₹80</p>
+   <button class="add-cart" data-price="80">Add to Cart</button>
+   </div>
 
-<div class="about-container">
-   <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
-class="about-img">
 
+   <!-- MAGGI -->
 
-<p>
-Welcome to Namak Shamak!  
-We serve fresh and tasty food with love.  
-Our mission is to deliver delicious meals that make every moment special.
-</p>
+   <h2 class="category-title">Maggi</h2>
 
-</div>
+   <div class="food-card"  data-category="maggi">
+   <h3>Plain Maggi</h3>
+   <p>₹40</p>
+   <button class="add-cart" data-price="40">Add to Cart</button>
+   </div>
 
-</section>
-<section id="reviews" class="reviews-section">
+   <div class="food-card"  data-category="maggi">
+   <h3>Masala Maggi</h3>
+   <p>₹50</p>
+   <button class="add-cart" data-price="50">Add to Cart</button>
+   </div>
 
-<h1>Customer Reviews</h1>
+   <div class="food-card" data-category="maggi">
+   <h3>Cheese Maggi</h3>
+   <p>₹60</p>
+   <button class="add-cart" data-price="60">Add to Cart</button>
+   </div>
 
-<div class="reviews-container">
 
-<div class="review-card">
+   <!-- BEVERAGES -->
 
-<p>⭐⭐⭐⭐⭐ Amazing taste!</p>
-<h4>- Rahul</h4>
+   <h2 class="category-title">Beverages</h2>
 
-</div>
+   <div class="food-card" data-category="beverages">
+   <h3>Cold Drink</h3>
+   <p>₹30</p>
+   <button class="add-cart" data-price="30">Add to Cart</button>
+   </div>
 
-<div class="review-card">
+   <div class="food-card"  data-category="beverages">
+   <h3>Coffee</h3>
+   <p>₹40</p>
+   <button class="add-cart" data-price="40">Add to Cart</button>
+   </div>
 
-<p>⭐⭐⭐⭐ Delicious food.</p>
-<h4>- Aman</h4>
+   </div>
 
-</div>
+   </section>
+   <section id="about" class="about-section">
 
-<div class="review-card">
+   <h1>About Us</h1>
 
-<p>⭐⭐⭐⭐⭐ Best pasta in town!</p>
-<h4>- Neha</h4>
+   <div class="about-container">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+   class="about-img">
 
-</div>
 
-</div>
+   <p>
+   Welcome to Rest & Dine!  
+   We serve fresh and tasty food with love.  
+   Our mission is to deliver delicious meals that make every moment special.
+   </p>
 
-</section>
-<section id="blog" class="about-section">
+   </div>
 
-<h1>Our Blog</h1>
+   </section>
+   <section id="reviews" class="reviews-section">
 
-<p>
-New dishes coming soon!  
-Stay tuned for exciting food updates.
-</p>
+   <h1>Customer Reviews</h1>
 
-</section>
-<!-- CART POPUP -->
+   <div class="reviews-container">
 
-<div id="cartPopup" class="cart-popup">
+   <div class="review-card">
 
-<h2>Your Cart</h2>
+   <p>⭐⭐⭐⭐⭐ Amazing taste!</p>
+   <h4>- Rahul</h4>
 
-<ul id="cart-items">
-<!-- Items appear here -->
-</ul>
+   </div>
 
-<p class="cart-total">
-Total Items: <span id="total-items">0</span>
-</p>
+   <div class="review-card">
 
+   <p>⭐⭐⭐⭐ Delicious food.</p>
+   <h4>- Aman</h4>
 
+   </div>
 
-<p class="cart-total">
-Total Price: ₹<span id="total-price">0</span>
-</p>
+   <div class="review-card">
 
-<button id="closeCart">Close</button>
-<h3>Payment Method</h3>
+   <p>⭐⭐⭐⭐⭐ Best pasta in town!</p>
+   <h4>- Neha</h4>
 
-<label>
-<input type="radio" name="payment" checked>
-Cash on Delivery
-</label>
+   </div>
 
-<br><br>
+   </div>
 
-<button id="placeOrder">
-Place Order
-</button>
+   </section>
+   <section id="blog" class="about-section">
 
-</div>
-<!-- ORDER SUCCESS POPUP -->
+   <h1>Our Blog</h1>
 
-<div id="orderPopup" class="cart-popup">
+   <p>
+   New dishes coming soon!  
+   Stay tuned for exciting food updates.
+   </p>
 
-<h2>🎉 Order Placed!</h2>
+   </section>
+   <!-- CART POPUP -->
 
-<p>
-Thank you for your order.<br>
-Your food will arrive soon!
-</p>
+   <div id="cartPopup" class="cart-popup">
 
-<button id="closeOrderPopup">
-OK
-</button>
+   <h2>Your Cart</h2>
 
-</div>
+   <ul id="cart-items">
+   <!-- Items appear here -->
+   </ul>
 
-<script src="script.js"></script>
-<!-- FOOTER SECTION -->
+   <p class="cart-total">
+   Total Items: <span id="total-items">0</span>
+   </p>
 
-<footer class="footer">
 
-<div class="footer-container">
 
-<!-- Brand -->
+   <p class="cart-total">
+   Total Price: ₹<span id="total-price">0</span>
+   </p>
 
-<div class="footer-box">
+   <button id="closeCart">Close</button>
+   <h3>Payment Method</h3>
 
-<h2>Namak Shamak</h2>
+   <label>
+   <input type="radio" name="payment" checked>
+   Cash on Delivery
+   </label>
 
-<p>
-Serving fresh and tasty food with love.
-Taste that makes you come back again!
-</p>
+   <br><br>
+   <!-- CUSTOMER DETAILS -->
 
-</div>
+   <div class="customer-details">
 
-<!-- Quick Links -->
+   <input
+   type="text"
+   id="customerName"
+   placeholder="Enter Your Name"
+   required
+   >
 
-<div class="footer-box">
+   <input
+   type="tel"
+   id="customerPhone"
+   placeholder="Enter Phone Number"
+   required
+   >
 
-<h3>Quick Links</h3>
+   <textarea
+   id="customerAddress"
+   placeholder="Enter Delivery Address"
+   required
+   ></textarea>
 
-<a href="#home">Home</a>
-<a href="#menu">Menu</a>
-<a href="#about">About</a>
-<a href="#reviews">Reviews</a>
-<a href="#blog">Blog</a>
+   </div>
+   <button id="placeOrder">
+   Place Order
+   </button>
 
-</div>
+   </div>
+   <!-- ORDER SUCCESS POPUP -->
 
-<!-- Contact Info -->
+   <div id="orderPopup" class="cart-popup">
 
-<div class="footer-box">
+   <h2>🎉 Order Placed!</h2>
 
-<h3>Contact</h3>
+   <p>
+   Thank you for your order.<br>
+   Your food will arrive soon!
+   </p>
 
-<p>📍 Malout, Punjab</p>
-<p>📞 +91 8360808824</p>
-<p>✉ rahuldevsoni2006@gmail.com</p>
+   <button id="closeOrderPopup">
+   OK
+   </button>
 
-</div>
+   </div>
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+   <script  src="script.js"></script>
+   <!-- FOOTER SECTION -->
 
-</div>
+   <footer class="footer">
 
-<!-- Bottom Line -->
+   <div class="footer-container">
 
-<div class="footer-bottom">
+   <!-- Brand -->
 
-<p>
-© 2026 Namak Shamak | All Rights Reserved
-</p>
+   <div class="footer-box">
 
-</div>
+   <h2>The Pasta Point</h2>
+      
+   <p>
+   Serving fresh and tasty food with love.
+   Taste that makes you come back again!
+   </p>
 
-</footer>
-</body>
-</html>
+   </div>
+
+   <!-- Quick Links -->
+
+   <div class="footer-box">
+
+   <h3>Quick Links</h3>
+
+   <a href="#home">Home</a>
+   <a href="#menu">Menu</a>
+   <a href="#about">About</a>
+   <a href="#reviews">Reviews</a>
+   <a href="#blog">Blog</a>
+
+   </div>
+
+   <!-- Contact Info -->
+
+   <div class="footer-box">
+
+   <h3>Contact</h3>
+
+   <p>📍 Malout, Punjab</p>
+   <p>📞 +91 8360808824</p>
+   <p>✉ rahuldevsoni2006@gmail.com</p>
+
+   </div>
+
+   </div>
+
+   <!-- Bottom Line -->
+
+   <div class="footer-bottom">
+
+   <p>
+   © 2026   The Pasta Point| All Rights Reserved
+   </p>
+
+   </div>
+
+   </footer>
+   </body>
+   </html>
